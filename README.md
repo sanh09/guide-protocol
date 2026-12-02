@@ -74,6 +74,9 @@ After editing a skill, rebuild its archive in `dist/` with `bash scripts/build-d
 
 ## Release notes
 
+### 2026-12-02: Auto-compaction in the Intermediate course
+- `cc-intermediate-app`: the tutor now explains that auto-compaction runs as the context nears the auto-compact window, and that `/autocompact` (or the Auto-compact window row in `/config`) changes that size (as of Claude Code 2.1.334). To update an uploaded skill, upload `dist/cc-intermediate-app.zip` again.
+
 ### 2026-11-26: License file names and a wording fix in the Advanced course
 - The license files are now `LICENSE-CC-BY-4.0.txt` and `NOTICE.txt` (they were `LICENSE-CC-BY-4.0` and `NOTICE`), the same names as in the plugin repositories. The license terms are the same.
 - Advanced course: the MCP scope lesson no longer spells out the path of the user settings file, and the sample key is written as `YOUR_API_KEY`, to match the Claude Code plugin. Nothing changes in what the lesson teaches, so you do not need to upload the skill again.

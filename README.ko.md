@@ -75,6 +75,9 @@ LICENSE, LICENSE-CC-BY-4.0.txt, NOTICE.txt  라이선스 (코드 MIT, 내용 CC 
 
 ## 업데이트 내역
 
+### 2026-12-02: 중급 과정의 자동 압축 설명
+- `cc-intermediate-app`: 자동 압축은 '자동 압축 창(auto-compact window)'에 가까워질 때 일어나고, `/autocompact`(또는 `/config`의 Auto-compact window 줄)로 그 크기를 바꿀 수 있다는 내용을 반영했습니다(Claude Code 2.1.334 기준). 앱에 올린 스킬을 바꾸려면 `dist/cc-intermediate-app.zip`을 다시 올리세요.
+
 ### 2026-11-26: 라이선스 파일 이름과 고급 과정 표현 수정
 - 라이선스 파일 이름이 `LICENSE-CC-BY-4.0.txt`, `NOTICE.txt`로 바뀌었습니다(전에는 `LICENSE-CC-BY-4.0`, `NOTICE`). 플러그인 저장소와 같은 이름입니다. 라이선스 내용은 같습니다.
 - 고급 과정: MCP 범위 레슨에서 사용자 설정 파일의 경로를 그대로 적지 않고, 예시 키는 `YOUR_API_KEY`로 적습니다(Claude Code 플러그인과 같게 맞춤). 가르치는 내용은 바뀌지 않으므로 스킬을 다시 올리지 않아도 됩니다.

@@ -1,6 +1,6 @@
 # Claude Code 중급 사실 정리 (공식 문서 확인본)
 
-마지막 확인: 2026-11 · 전체 문서 목록: https://code.claude.com/docs/llms.txt
+마지막 확인: 2026-12-02 · 전체 문서 목록: https://code.claude.com/docs/llms.txt
 버전마다 다를 수 있다. 학습자 화면이나 `claude --help`, `/help`와 다르면 학습자 환경이 우선이다.
 
 ## 좋은 요청 (Best practices)
@@ -54,7 +54,7 @@
 - `/rename`: 세션 이름 붙이기.
 - `/compact <지시>`: 예 `/compact Focus on the API changes`. `/rewind`의 "Summarize from here / up to here"로 일부만 요약할 수 있다.
 - `/btw`: 답이 대화 기록에 들어가지 않는 곁가지 질문.
-- 컨텍스트가 거의 차면 자동으로 압축된다.
+- 컨텍스트가 자동 압축 창(auto-compact window)에 가까워지면 자동으로 압축된다. 언제 압축할지는 `/autocompact 500k`처럼 토큰 수를 주어 바꿀 수 있고(`/config`의 Auto-compact window 줄에서도 보고 바꿀 수 있음), 실제 사용량은 `/context`로 본다. 기준값은 모델과 설정에 따라 다르다. (출처: https://code.claude.com/docs/en/context-window)
 - 조사 위임: "use a subagent to investigate ...". 별도 컨텍스트에서 읽고 요약만 돌려준다.
 
 ## `claude -p` 비대화형 실행

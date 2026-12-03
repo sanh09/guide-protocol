@@ -74,6 +74,9 @@ After editing a skill, rebuild its archive in `dist/` with `bash scripts/build-d
 
 ## Release notes
 
+### 2026-12-03: Adding claude.ai connectors from the terminal in the Advanced course
+- `cc-advanced-app`: the MCP lesson now covers `claude mcp add --web <name> <url>`, which adds a remote MCP server to your claude.ai account as a connector instead of to your Claude Code configuration (as of Claude Code 2.1.335). To update an uploaded skill, upload `dist/cc-advanced-app.zip` again.
+
 ### 2026-12-02: Auto-compaction in the Intermediate course
 - `cc-intermediate-app`: the tutor now explains that auto-compaction runs as the context nears the auto-compact window, and that `/autocompact` (or the Auto-compact window row in `/config`) changes that size (as of Claude Code 2.1.334). To update an uploaded skill, upload `dist/cc-intermediate-app.zip` again.
 

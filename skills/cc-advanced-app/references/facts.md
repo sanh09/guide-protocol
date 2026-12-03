@@ -1,6 +1,6 @@
 # Claude Code 고급 사실 정리 (공식 문서 확인본)
 
-마지막 확인: 2026-11 · 전체 문서 목록: https://code.claude.com/docs/llms.txt
+마지막 확인: 2026-12-03 · 전체 문서 목록: https://code.claude.com/docs/llms.txt
 고급 기능은 자주 바뀐다. 세부 형식이 여기와 다르게 동작하면 해당 공식 문서를 다시 확인한다.
 
 ## 확장 기능 선택
@@ -22,6 +22,7 @@
 - `.mcp.json` 서버는 대화형 세션에서 사용 전 승인을 묻는다. 선택 초기화는 `claude mcp reset-project-choices`.
 - 관리: `claude mcp list`, `claude mcp get <name>`, `claude mcp remove <name>`. 세션에서는 `/mcp`(상태: `✔ Connected`, `! Needs authentication`, `✘ Failed to connect`, `⏸ Pending approval`).
 - OAuth: `/mcp`에서 서버 선택 후 브라우저 로그인, 또는 `claude mcp login <name>` / `claude mcp logout <name>`.
+- claude.ai 커넥터로 추가: `claude mcp add --web <name> <https 주소>`, 예 `claude mcp add --web notion https://mcp.notion.com/mcp`. 원격 서버를 Claude Code 설정이 아니라 claude.ai 계정의 커넥터로 추가한다(claude.ai 로그인 필요. Pro·Max·Ultra는 v2.1.330 이상, Team·Enterprise는 v2.1.332 이상). 브라우저에서 claude.ai로 마무리하고, 열린 세션에서는 `/reload-plugins` 후 `/mcp`로 확인한다. 범위·헤더·OAuth 옵션을 정하려면 `--transport http`를 쓴다. 커넥터 삭제는 `claude mcp remove`가 아니라 claude.ai의 커넥터 설정에서 한다.
 - 리소스 참조: `@server:resource`, 예 `@github:repos/owner/repo/issues` (출처: common-workflows)
 
 ## 서브에이전트

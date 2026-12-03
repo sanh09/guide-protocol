@@ -59,6 +59,7 @@ claude
 핵심 개념
 - MCP = AI와 외부 도구를 잇는 공개 표준. 서버를 추가하면 Claude가 그 시스템의 도구를 쓸 수 있다.
 - 원격: `claude mcp add --transport http notion https://mcp.notion.com/mcp`
+- claude.ai 커넥터로 추가: `claude mcp add --web notion https://mcp.notion.com/mcp`. Claude Code 설정이 아니라 claude.ai 계정에 커넥터로 저장되고, 브라우저에서 claude.ai로 마무리한다(유료 요금제, claude.ai 로그인 필요).
 - 로컬: `claude mcp add --env AIRTABLE_API_KEY=YOUR_API_KEY --transport stdio airtable -- npx -y airtable-mcp-server`. `--` 뒤는 서버 실행 명령이다.
 - 범위: `local`(기본, 나만·이 프로젝트, 홈 폴더의 Claude Code 사용자 설정 파일에 저장) / `project`(`.mcp.json`, 팀 공유) / `user`(나만·모든 프로젝트).
 - `.mcp.json`은 `${VAR}` 환경 변수 확장을 지원한다. 토큰은 여기에 직접 쓰지 않는다.

@@ -74,6 +74,9 @@ After editing a skill, rebuild its archive in `dist/` with `bash scripts/build-d
 
 ## Release notes
 
+### 2026-12-09: Installing a plugin straight from a git repository in the Advanced course
+- `cc-advanced-app`: the plugin facts now cover `/plugin install` with a git address (GitHub `owner/repo`, an `https://` clone URL or a `git@` address), which installs a plugin without adding its marketplace first (as of Claude Code 2.1.337). It skips the confirmation step, so the tutor reminds you to read the plugin's source first. To update an uploaded skill, upload `dist/cc-advanced-app.zip` again.
+
 ### 2026-12-03: Adding claude.ai connectors from the terminal in the Advanced course
 - `cc-advanced-app`: the MCP lesson now covers `claude mcp add --web <name> <url>`, which adds a remote MCP server to your claude.ai account as a connector instead of to your Claude Code configuration (as of Claude Code 2.1.335). To update an uploaded skill, upload `dist/cc-advanced-app.zip` again.
 

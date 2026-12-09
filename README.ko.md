@@ -75,6 +75,9 @@ LICENSE, LICENSE-CC-BY-4.0.txt, NOTICE.txt  라이선스 (코드 MIT, 내용 CC 
 
 ## 업데이트 내역
 
+### 2026-12-09: 고급 과정에 git 저장소에서 바로 플러그인 설치하기
+- `cc-advanced-app`: 플러그인 사실 정리에 git 주소(GitHub `owner/repo`, `https://` 클론 주소, `git@` 주소)로 `/plugin install`하는 방법을 넣었습니다. 마켓플레이스를 먼저 추가하지 않고 플러그인을 설치합니다(Claude Code 2.1.337 기준). 확인 단계 없이 설치되므로 먼저 플러그인 소스를 읽어 보라고 안내합니다. 앱에 올린 스킬을 바꾸려면 `dist/cc-advanced-app.zip`을 다시 올리세요.
+
 ### 2026-12-03: 고급 과정에 터미널에서 claude.ai 커넥터 추가하기
 - `cc-advanced-app`: MCP 레슨에 `claude mcp add --web <이름> <주소>`를 넣었습니다. 원격 MCP 서버를 Claude Code 설정이 아니라 claude.ai 계정의 커넥터로 추가하는 명령입니다(Claude Code 2.1.335 기준). 앱에 올린 스킬을 바꾸려면 `dist/cc-advanced-app.zip`을 다시 올리세요.
 

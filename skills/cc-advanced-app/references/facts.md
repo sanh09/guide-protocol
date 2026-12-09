@@ -1,6 +1,6 @@
 # Claude Code 고급 사실 정리 (공식 문서 확인본)
 
-마지막 확인: 2026-12-03 · 전체 문서 목록: https://code.claude.com/docs/llms.txt
+마지막 확인: 2026-12-09 · 전체 문서 목록: https://code.claude.com/docs/llms.txt
 고급 기능은 자주 바뀐다. 세부 형식이 여기와 다르게 동작하면 해당 공식 문서를 다시 확인한다.
 
 ## 확장 기능 선택
@@ -71,6 +71,7 @@
 - 항목 `name` = 설치 ID(`이름@마켓플레이스`). `plugin.json`의 `name` = 스킬 접두사. 둘을 같게 맞춘다.
 - 예약 이름: 제3자 플러그인 이름은 `claude-`, `anthropic-`, `anthropics-`, `cc-plugin-`로 시작할 수 없고 `claude`, `anthropic`, `claude-code` 등도 쓸 수 없다(validate가 거부, 2026-11 확인).
 - 명령: `claude plugin validate <dir>`, `claude plugin marketplace add <dir|owner/repo>`, `claude plugin install <plugin>@<marketplace>`, `claude plugin list`, `claude plugin details <plugin>`, `claude plugin marketplace remove <name>`. 세션 안에서는 `/plugin ...`, 편집 후 `/reload-plugins`.
+- git 저장소에서 바로 설치(v2.1.337 이상): 터미널 세션에서 `/plugin install`을 직접 입력한 뒤 저장소 주소(GitHub `owner/repo`, 사용자 이름 없는 `https://` 클론 주소, `git@` 주소)를 입력하거나 붙여 넣는다. 명령 전체를 한꺼번에 붙여 넣으면 `Marketplace "<name>" not found`가 뜬다. 마켓플레이스를 먼저 추가하지 않아도 되지만 확인 단계 없이 설치되므로, 먼저 저장소를 받아 플러그인 소스를 읽어 본다. 저장소에 플러그인이 하나면 사용자 범위에 설치하고 `/reload-plugins`까지 실행한다. 여러 개면 이름 목록을 보여 주므로 `/plugin install <plugin>@<marketplace>`로 하나를 설치한다.
 - 배포: git 호스트에 push → 사용자는 `claude plugin marketplace add <owner>/<repo>`.
 - 실제 사례: `sanh09/code-guide-protocol`(마켓플레이스 `sanh09-skills`, 플러그인 `codeguide-basics`, `codeguide-intermediate`, `codeguide-advanced`. 각 플러그인에 스킬 `cc-basics`, `cc-intermediate`, `cc-advanced`가 하나씩 들어 있다).
 

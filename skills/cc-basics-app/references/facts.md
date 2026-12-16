@@ -1,6 +1,6 @@
 # Claude Code 기초 사실 정리 (공식 문서 확인본)
 
-마지막 확인: 2026-11 · 출처: https://code.claude.com/docs (전체 목록: https://code.claude.com/docs/llms.txt)
+마지막 확인: 2026-12-16 · 출처: https://code.claude.com/docs (전체 목록: https://code.claude.com/docs/llms.txt)
 Claude Code는 자주 업데이트된다. 여기와 학습자 화면이 다르면 학습자 화면(`/help`)이 우선이다.
 
 ## 입력 기호 (Quick commands)
@@ -100,6 +100,7 @@ CLAUDE.md는 Claude가 매 세션 시작 때 읽는 "지침 메모". 매번 같�
 - 다른 파일 가져오기: CLAUDE.md 안에 `@path/to/file` 형식으로 쓰면 그 파일 내용도 함께 로드된다. 예: `@README.md`
 - 추가·수정 방법: `/memory`로 파일 열어 편집, 또는 Claude에게 "이 내용을 CLAUDE.md에 추가해줘"라고 요청.
 - 자동 메모리(auto memory): "항상 pnpm 써"처럼 기억해 달라고 하면 Claude가 스스로 `~/.claude/projects/<프로젝트>/memory/`에 메모를 남긴다. `/memory`에서 켜고 끌 수 있다.
+- CLAUDE.md와 자동 메모리의 차이: CLAUDE.md는 내가 쓰는 지시와 규칙, 자동 메모리는 Claude가 내 수정과 선호에서 배운 점을 적는 메모다. 반드시 지켜야 할 규칙은 CLAUDE.md에 넣는다(v2.1.348부터 자동 메모리의 `MEMORY.md`는 꼭 따라야 할 지시로 취급되지 않는다). 둘 다 강제 설정이 아니라 맥락이므로, 무조건 막아야 하는 동작은 권한 규칙이나 훅으로 막는다.
 - 로드됐는지 확인: `/context`의 Memory files 목록 또는 `/memory`.
 - 저장소에 AGENTS.md만 있고 CLAUDE.md가 없으면 AGENTS.md를 대신 읽는다.
 

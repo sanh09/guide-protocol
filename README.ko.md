@@ -75,6 +75,9 @@ LICENSE, LICENSE-CC-BY-4.0.txt, NOTICE.txt  라이선스 (코드 MIT, 내용 CC 
 
 ## 업데이트 내역
 
+### 2026-12-16: 기초 과정의 CLAUDE.md와 자동 메모리 차이
+- `cc-basics-app`: 메모리 사실 정리에 둘의 차이를 넣었습니다. CLAUDE.md는 내가 쓰는 지시와 규칙, 자동 메모리는 Claude가 내 수정에서 배운 점입니다. 자동 메모리의 `MEMORY.md`는 더 이상 꼭 따라야 할 지시로 취급되지 않으므로(Claude Code 2.1.348 기준), 반드시 지켜야 할 규칙은 CLAUDE.md에 넣으라고 안내합니다. 앱에 올린 스킬을 바꾸려면 `dist/cc-basics-app.zip`을 다시 올리세요.
+
 ### 2026-12-09: 고급 과정에 git 저장소에서 바로 플러그인 설치하기
 - `cc-advanced-app`: 플러그인 사실 정리에 git 주소(GitHub `owner/repo`, `https://` 클론 주소, `git@` 주소)로 `/plugin install`하는 방법을 넣었습니다. 마켓플레이스를 먼저 추가하지 않고 플러그인을 설치합니다(Claude Code 2.1.337 기준). 확인 단계 없이 설치되므로 먼저 플러그인 소스를 읽어 보라고 안내합니다. 앱에 올린 스킬을 바꾸려면 `dist/cc-advanced-app.zip`을 다시 올리세요.
 

@@ -74,6 +74,9 @@ After editing a skill, rebuild its archive in `dist/` with `bash scripts/build-d
 
 ## Release notes
 
+### 2026-12-16: CLAUDE.md versus auto memory in the Basics course
+- `cc-basics-app`: the memory facts now explain the difference: CLAUDE.md holds the instructions and rules you write, while auto memory holds what Claude learns from your corrections. Rules that must always hold belong in CLAUDE.md, because auto memory's `MEMORY.md` is no longer treated as instructions to follow exactly (as of Claude Code 2.1.348). To update an uploaded skill, upload `dist/cc-basics-app.zip` again.
+
 ### 2026-12-09: Installing a plugin straight from a git repository in the Advanced course
 - `cc-advanced-app`: the plugin facts now cover `/plugin install` with a git address (GitHub `owner/repo`, an `https://` clone URL or a `git@` address), which installs a plugin without adding its marketplace first (as of Claude Code 2.1.337). It skips the confirmation step, so the tutor reminds you to read the plugin's source first. To update an uploaded skill, upload `dist/cc-advanced-app.zip` again.
 

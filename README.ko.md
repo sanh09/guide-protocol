@@ -75,6 +75,9 @@ LICENSE, LICENSE-CC-BY-4.0.txt, NOTICE.txt  라이선스 (코드 MIT, 내용 CC 
 
 ## 업데이트 내역
 
+### 2026-12-19: 고급 과정에 MCP 서버가 주는 스킬
+- `cc-advanced-app`: 스킬 사실 정리에 MCP 서버가 도구와 함께 주는 스킬을 넣었습니다(Claude Code 2.1.353에서 정식 기능). 이름은 `<서버>:<스킬>`이고 `/docs:pdf`처럼 부르며, 필요 버전, 쓸 수 있는 요금제와 세션, 무시되는 기능, `Skill(mcp__docs__*)` 같은 deny·ask 규칙으로 막거나 매번 묻게 하는 방법을 안내합니다. 앱에 올린 스킬을 바꾸려면 `dist/cc-advanced-app.zip`을 다시 올리세요.
+
 ### 2026-12-16: 기초 과정의 CLAUDE.md와 자동 메모리 차이
 - `cc-basics-app`: 메모리 사실 정리에 둘의 차이를 넣었습니다. CLAUDE.md는 내가 쓰는 지시와 규칙, 자동 메모리는 Claude가 내 수정에서 배운 점입니다. 자동 메모리의 `MEMORY.md`는 더 이상 꼭 따라야 할 지시로 취급되지 않으므로(Claude Code 2.1.348 기준), 반드시 지켜야 할 규칙은 CLAUDE.md에 넣으라고 안내합니다. 앱에 올린 스킬을 바꾸려면 `dist/cc-basics-app.zip`을 다시 올리세요.
 

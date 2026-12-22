@@ -75,6 +75,9 @@ LICENSE, LICENSE-CC-BY-4.0.txt, NOTICE.txt  라이선스 (코드 MIT, 내용 CC 
 
 ## 업데이트 내역
 
+### 2026-12-22: 기초 과정의 노력 단축키와 자동 메모리 읽기 한도
+- `cc-basics-app`: 단축키 표에 지금 세션의 노력(effort) 수준을 바꾸는 `Shift+↑` / `Shift+↓`(또는 `Ctrl+X` 다음 `=` / `-`)를 넣고, 메모리 사실 정리에 자동 메모리의 `MEMORY.md`는 세션 시작 때 앞 200줄 또는 25KB까지만 읽히며 이를 넘으면 시작 경고와 `/status` 표시가 나온다는 점을 넣었습니다(Claude Code 2.1.354). 앱에 올린 스킬을 바꾸려면 `dist/cc-basics-app.zip`을 다시 올리세요.
+
 ### 2026-12-19: 고급 과정에 MCP 서버가 주는 스킬
 - `cc-advanced-app`: 스킬 사실 정리에 MCP 서버가 도구와 함께 주는 스킬을 넣었습니다(Claude Code 2.1.353에서 정식 기능). 이름은 `<서버>:<스킬>`이고 `/docs:pdf`처럼 부르며, 필요 버전, 쓸 수 있는 요금제와 세션, 무시되는 기능, `Skill(mcp__docs__*)` 같은 deny·ask 규칙으로 막거나 매번 묻게 하는 방법을 안내합니다. 앱에 올린 스킬을 바꾸려면 `dist/cc-advanced-app.zip`을 다시 올리세요.
 

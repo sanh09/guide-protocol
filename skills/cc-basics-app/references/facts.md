@@ -1,6 +1,6 @@
 # Claude Code 기초 사실 정리 (공식 문서 확인본)
 
-마지막 확인: 2026-12-16 · 출처: https://code.claude.com/docs (전체 목록: https://code.claude.com/docs/llms.txt)
+마지막 확인: 2026-12-22 · 출처: https://code.claude.com/docs (전체 목록: https://code.claude.com/docs/llms.txt)
 Claude Code는 자주 업데이트된다. 여기와 학습자 화면이 다르면 학습자 화면(`/help`)이 우선이다.
 
 ## 입력 기호 (Quick commands)
@@ -32,6 +32,7 @@ Claude Code는 자주 업데이트된다. 여기와 학습자 화면이 다르�
 | `Ctrl+O` | 자세한 작업 내역(transcript) 보기 |
 | `Ctrl+L` | 화면 다시 그리기(화면이 깨졌을 때) |
 | `Ctrl+G` | 프롬프트를 기본 텍스트 편집기에서 편집 |
+| `Shift+↑` / `Shift+↓` (또는 `Ctrl+X` 다음 `=` / `-`) | 지금 세션의 노력(effort) 수준을 한 단계 올리거나 내림(v2.1.354부터. 쓰는 환경·모델에 따라 안 될 수 있으며, 그때는 `/effort`를 쓴다) |
 | 줄바꿈 | `\` + `Enter`(모든 터미널), `Ctrl+J`(모든 터미널), `Shift+Enter`(iTerm2, Windows Terminal, Apple 터미널 등 대부분) |
 
 ## 입력창 자동 제안 (Prompt suggestions)
@@ -99,7 +100,7 @@ CLAUDE.md는 Claude가 매 세션 시작 때 읽는 "지침 메모". 매번 같�
 - `/init`: 코드베이스를 분석해 빌드 명령, 테스트 방법, 관례를 담은 CLAUDE.md 초안을 만든다.
 - 다른 파일 가져오기: CLAUDE.md 안에 `@path/to/file` 형식으로 쓰면 그 파일 내용도 함께 로드된다. 예: `@README.md`
 - 추가·수정 방법: `/memory`로 파일 열어 편집, 또는 Claude에게 "이 내용을 CLAUDE.md에 추가해줘"라고 요청.
-- 자동 메모리(auto memory): "항상 pnpm 써"처럼 기억해 달라고 하면 Claude가 스스로 `~/.claude/projects/<프로젝트>/memory/`에 메모를 남긴다. `/memory`에서 켜고 끌 수 있다.
+- 자동 메모리(auto memory): "항상 pnpm 써"처럼 기억해 달라고 하면 Claude가 스스로 `~/.claude/projects/<프로젝트>/memory/`에 메모를 남긴다. `/memory`에서 켜고 끌 수 있다. 세션을 시작할 때 `MEMORY.md`는 앞 200줄 또는 25KB 중 먼저 닿는 곳까지만 읽힌다. v2.1.354부터 이 한도를 넘으면 시작할 때 경고가 뜨고 `/status`에도 표시된다.
 - CLAUDE.md와 자동 메모리의 차이: CLAUDE.md는 내가 쓰는 지시와 규칙, 자동 메모리는 Claude가 내 수정과 선호에서 배운 점을 적는 메모다. 반드시 지켜야 할 규칙은 CLAUDE.md에 넣는다(v2.1.348부터 자동 메모리의 `MEMORY.md`는 꼭 따라야 할 지시로 취급되지 않는다). 둘 다 강제 설정이 아니라 맥락이므로, 무조건 막아야 하는 동작은 권한 규칙이나 훅으로 막는다.
 - 로드됐는지 확인: `/context`의 Memory files 목록 또는 `/memory`.
 - 저장소에 AGENTS.md만 있고 CLAUDE.md가 없으면 AGENTS.md를 대신 읽는다.

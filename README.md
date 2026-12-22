@@ -74,6 +74,9 @@ After editing a skill, rebuild its archive in `dist/` with `bash scripts/build-d
 
 ## Release notes
 
+### 2026-12-22: Effort shortcut and auto memory load limit in the Basics course
+- `cc-basics-app`: the shortcut table now lists `Shift+Up` / `Shift+Down` (or `Ctrl+X` then `=` / `-`) for changing the effort level in the current session, and the memory facts now say that only the first 200 lines or 25KB of auto memory's `MEMORY.md` load at session start, with a start-up warning and a `/status` line when it is over that limit (Claude Code 2.1.354). To update an uploaded skill, upload `dist/cc-basics-app.zip` again.
+
 ### 2026-12-19: Skills from MCP servers in the Advanced course
 - `cc-advanced-app`: the skills facts now cover skills that an MCP server provides alongside its tools (generally available as of Claude Code 2.1.353). They are named `<server>:<skill>` and run like `/docs:pdf`; the facts also give the required versions, which plans and sessions support them, which skill features they ignore, and how to block them or be asked each time with deny or ask rules such as `Skill(mcp__docs__*)`. To update an uploaded skill, upload `dist/cc-advanced-app.zip` again.
 
